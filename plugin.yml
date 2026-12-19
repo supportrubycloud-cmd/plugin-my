@@ -1,0 +1,16 @@
+name: UltimateGroup
+version: '1.0.0'
+main: com.ultimategroup.UltimateGroup
+api-version: '26.1'
+description: Lifesteal + Team plugin
+commands:
+  team:
+    description: Team commands
+    usage: /team help
+    aliases: [ug]
+  remove:
+    description: Remove a member from your team (team admin only)
+    usage: /remove member <player>
+  back:
+    description: Teleport back to your last death location
+    usage: /back

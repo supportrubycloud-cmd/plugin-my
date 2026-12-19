@@ -1,0 +1,6 @@
+# UltimateGroup config
+hearts:
+  start: 10   # every player starts with this many hearts
+  min: 1      # nobody can go below this many hearts
+  max: 20     # nobody can go above this many hearts
+invite-expire-seconds: 120
